@@ -1,0 +1,9 @@
+project: savantenvs/raygui
+target: fuzz_textbox
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_textbox/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_textbox
+    libfuzzer: true
+    timeout: 10
