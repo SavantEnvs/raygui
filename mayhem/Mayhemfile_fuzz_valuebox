@@ -1,0 +1,9 @@
+project: savantenvs/raygui
+target: fuzz_valuebox
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_valuebox/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_valuebox
+    libfuzzer: true
+    timeout: 10
